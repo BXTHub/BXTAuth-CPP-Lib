@@ -1,0 +1,16 @@
+obj/
+bin/
+target/
+.vs/
+*.user
+*.suo
+*.pdb
+__pycache__/
+*.pyc
+*.egg-info/
+node_modules/
+packages/
+.DS_Store
+Thumbs.db
+Logs/
+test.json
